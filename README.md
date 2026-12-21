@@ -15,6 +15,8 @@ Haz clic en el siguiente botón:
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](URL_DEL_NOTEBOOK_EN_GITHUB)
 
+https://colab.research.google.com/drive/1WRifWilhkNyoQXBPwd3OxhIWBj1M8XQ1?usp=sharing
+
 O:
 
 1. Abre el archivo `.ipynb` en GitHub
